@@ -10,7 +10,7 @@
 <table>
   <tr>
     <td width="30%" valign="top">
-      <img src="https://github.com/user-attachments/assets/ffc6a003-0abf-4335-8d92-876fd9acad5b" width="100%" alt="anime" />
+      <img src="https://github.com/user-attachments/assets/4df37e42-7876-43fa-a041-aad145534606" width="100%" alt="Sasuke" />
     </td>
     <td width="70%" valign="top">
       <ul>
