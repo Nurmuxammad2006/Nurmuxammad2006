@@ -24,7 +24,7 @@
 
 <br />
 
-<img width="640" height="640" alt="profile" src="https://github.com/user-attachments/assets/ffc6a003-0abf-4335-8d92-876fd9acad5b" />
+<img width="250" height="250" alt="profile" src="https://github.com/user-attachments/assets/ffc6a003-0abf-4335-8d92-876fd9acad5b" />
 
 <h3 align="center">Tools</h3>
 
