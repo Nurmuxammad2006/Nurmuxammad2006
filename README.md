@@ -1,21 +1,36 @@
-<img src="https://github.com/user-attachments/assets/5d2eafea-a1f6-49d5-a38c-2a0dd920e987" width="100%" alt="banner" />
+```html
+<!-- Banner -->
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Banner" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
 <h3 align="center">Biography</h3>
 
-<img align="left" src="./anime.gif" width="220" hspace="30" alt="anime" />
+<!-- Biography: 30% Image + 70% Text -->
+<table width="100%">
+  <tr>
+    <td width="30%" valign="middle" align="center">
+      <img
+        src="./biography.png"
+        width="100%"
+        alt="Biography image"
+      />
+    </td>
 
-<ul>
-  <li>Hi, I'm <b>Nurmuxammad Gofurjonov</b> — a Java backend developer who believes great products start with clean code and solid architecture.</li>
-  <li>3+ years of learning, building and breaking things in IT, and I'm still hungry for more.</li>
-  <li>I love crafting backends that are scalable, secure and production-ready: Spring Boot, Hibernate, REST APIs, PostgreSQL, JWT.</li>
-  <li>Team player and solo builder: I've worked on collaborative projects and self-made ones.</li>
-  <li>I speak Uzbek, Russian and English.</li>
-  <li>Got an idea that needs a solid backend? Let's build it together, contact links are below ↓</li>
-</ul>
-
-<br clear="left" />
+    <td width="70%" valign="middle">
+      <ul>
+        <li>Hi, I'm <b>Nurmuxammad Gofurjonov</b> — a Java backend developer who believes great products start with clean code and solid architecture.</li>
+        <li>3+ years of learning, building and breaking things in IT, and I'm still hungry for more.</li>
+        <li>I love crafting backends that are scalable, secure and production-ready: Spring Boot, Hibernate, REST APIs, PostgreSQL, JWT.</li>
+        <li>Team player and solo builder: I've worked on collaborative projects and self-made ones.</li>
+        <li>I speak Uzbek, Russian and English.</li>
+        <li>Got an idea that needs a solid backend? Let's build it together, contact links are below ↓</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
@@ -46,8 +61,9 @@
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black" />
 <img src="https://img.shields.io/badge/Agile-0052CC?style=flat&logo=jira&logoColor=white" />
 <img src="https://img.shields.io/badge/Waterfall-5c5c5c?style=flat" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
 <h3 align="center">Contact</h3>
 
@@ -56,5 +72,7 @@
 <a href="https://discord.com/users/ID"><img src="https://img.shields.io/badge/DISCORD-1c1c28?style=flat-square&logo=discord&logoColor=a78bfa" /><img src="https://img.shields.io/badge/USERNAME-a78bfa?style=flat-square" /></a>
 <a href="https://pinterest.com/USERNAME"><img src="https://img.shields.io/badge/PINTEREST-1c1c28?style=flat-square&logo=pinterest&logoColor=f43f5e" /><img src="https://img.shields.io/badge/USERNAME-f43f5e?style=flat-square" /></a>
 <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/TELEGRAM-1c1c28?style=flat-square&logo=telegram&logoColor=38bdf8" /><img src="https://img.shields.io/badge/USERNAME-38bdf8?style=flat-square" /></a>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b9d,100:a78bfa&height=70&section=footer" width="100%" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b9d,100:a78bfa&height=70&section=footer" width="100%" />
+```
