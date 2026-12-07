@@ -3,15 +3,9 @@
 <img src="https://github.com/user-attachments/assets/5d2eafea-a1f6-49d5-a38c-2a0dd920e987" width="100%" alt="banner" />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
-<p align="center">
-  <b>Junior-to-mid Java Backend Developer</b><br/>
-  <sub>3+ years of learning, building and breaking things in IT ✧<br/>
-  I design scalable, production-ready backends with <b>Spring Boot</b>, <b>Hibernate (JPA)</b>,<br/>
-  <b>REST APIs</b>, <b>PostgreSQL</b> and <b>JWT authentication</b>.<br/>
-  CS student @ PDP University · Tashkent 🇺🇿 · Let's build something solid.</sub>
-</p>
+<img src="./bio.svg" width="100%" alt="Biography of Nurmuxammad Gofurjonov" />
 
-<h3>✧ TECH STACK ✧</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
 <!-- Backend -->
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
@@ -49,10 +43,9 @@
 <img src="https://img.shields.io/badge/Agile-0052CC?style=flat&logo=jira&logoColor=white" />
 <img src="https://img.shields.io/badge/Waterfall-5c5c5c?style=flat" />
 
+<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=2&section=header" width="40%" />
-
-<h3>✧ CONNECT ✧</h3>
 
 <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-1c1c28?style=flat-square&logo=instagram&logoColor=ff6b9d" /><img src="https://img.shields.io/badge/USERNAME-ff6b9d?style=flat-square" /></a>
 &nbsp;
