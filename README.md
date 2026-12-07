@@ -1,3 +1,4 @@
+
 <img src="https://github.com/user-attachments/assets/d46948bd-1fd7-415b-b483-e3bdb1c53fc9"
      width="100%"
      height="400px"
@@ -10,7 +11,10 @@
 <table>
   <tr>
     <td width="30%" valign="top">
-      <img src="https://github.com/user-attachments/assets/4df37e42-7876-43fa-a041-aad145534606" width="100%" alt="Sasuke" />
+      <img src="https://github.com/user-attachments/assets/4df37e42-7876-43fa-a041-aad145534606"
+           width="100%"
+           height="350px"
+           alt="Sasuke" />
     </td>
     <td width="70%" valign="top">
       <ul>
