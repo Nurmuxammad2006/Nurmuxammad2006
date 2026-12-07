@@ -1,4 +1,3 @@
-![Uploading githubbanner-ezgif.com-optimize.gif…]()
 <img src="https://github.com/user-attachments/assets/5d2eafea-a1f6-49d5-a38c-2a0dd920e987" width="100%" alt="banner" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
