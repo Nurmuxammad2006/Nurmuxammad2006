@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="30%" valign="top">
-      <img src="./anime.gif" width="100%" alt="anime" />
+      <img src="https://github.com/user-attachments/assets/ffc6a003-0abf-4335-8d92-876fd9acad5b" width="100%" alt="anime" />
     </td>
     <td width="70%" valign="top">
       <ul>
@@ -23,8 +23,6 @@
 </table>
 
 <br />
-
-<img width="250" height="250" alt="profile" src="https://github.com/user-attachments/assets/ffc6a003-0abf-4335-8d92-876fd9acad5b" />
 
 <h3 align="center">Tools</h3>
 
