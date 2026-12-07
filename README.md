@@ -1,7 +1,6 @@
-<img src="https://github.com/user-attachments/assets/5d2eafea-a1f6-49d5-a38c-2a0dd920e987" width="100%" alt="banner" />
+<img src="https://github.com/user-attachments/assets/f349f7a2-a2c4-4c8a-bffa-691ce59e21cc" width="100%" alt="banner" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
-<img width="736" height="414" alt="githubbanner-ezgif com-optimize" src="https://github.com/user-attachments/assets/f349f7a2-a2c4-4c8a-bffa-691ce59e21cc" />
 
 <h3 align="center">Biography</h3>
 
