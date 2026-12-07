@@ -4,9 +4,18 @@
 
 <h3 align="center">Biography</h3>
 
-<p align="justify">
-I am Nurmuxammad Gofurjonov, a Java backend developer. For over three years now I have been learning IT and developing my skills every single day, and what began as curiosity has grown into a real passion for building software that works, scales and lasts. I turn what I learn into practice through both team collaborations and self-made projects. My daily tools are Spring Boot, Hibernate (JPA), REST APIs and PostgreSQL, secured with JWT authentication and backed by Redis, WebSockets, Docker and CI/CD pipelines. I care about clean architecture, readable code and production-ready decisions, because a good system is the one that keeps working long after the first deploy. I enjoy teamwork as much as building alone, I speak Uzbek, Russian and English, and I am always ready to learn the next thing. If you have an idea that needs a solid backend, let us build it together.
-</p>
+<img align="left" src="./anime.gif" width="220" hspace="30" alt="anime" />
+
+<ul>
+  <li>Hi, I'm <b>Nurmuxammad Gofurjonov</b> — a Java backend developer who believes great products start with clean code and solid architecture.</li>
+  <li>3+ years of learning, building and breaking things in IT, and I'm still hungry for more.</li>
+  <li>I love crafting backends that are scalable, secure and production-ready: Spring Boot, Hibernate, REST APIs, PostgreSQL, JWT.</li>
+  <li>Team player and solo builder: I've worked on collaborative projects and self-made ones.</li>
+  <li>I speak Uzbek, Russian and English.</li>
+  <li>Got an idea that needs a solid backend? Let's build it together, contact links are below ↓</li>
+</ul>
+
+<br clear="left" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
