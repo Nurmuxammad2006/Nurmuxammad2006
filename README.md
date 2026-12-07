@@ -3,6 +3,14 @@
 <img src="https://github.com/user-attachments/assets/5d2eafea-a1f6-49d5-a38c-2a0dd920e987" width="100%" alt="banner" />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
+<p align="center">
+  <b>Junior-to-mid Java Backend Developer</b><br/>
+  <sub>3+ years of learning, building and breaking things in IT ✧<br/>
+  I design scalable, production-ready backends with <b>Spring Boot</b>, <b>Hibernate (JPA)</b>,<br/>
+  <b>REST APIs</b>, <b>PostgreSQL</b> and <b>JWT authentication</b>.<br/>
+  CS student @ PDP University · Tashkent 🇺🇿 · Let's build something solid.</sub>
+</p>
+
 <h3>✧ TECH STACK ✧</h3>
 
 <!-- Backend -->
