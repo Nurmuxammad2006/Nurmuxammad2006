@@ -9,7 +9,7 @@ I am Nurmuxammad Gofurjonov, a Java backend developer from Tashkent, Uzbekistan.
 </p>
 
 <p align="justify">
-I am studying Computer Science at PDP University, and I turn what I learn into practice through both team collaborations and self-made projects. My daily tools are Spring Boot, Hibernate (JPA), REST APIs and PostgreSQL, secured with JWT authentication and backed by Redis, WebSockets, Docker and CI/CD pipelines.
+I turn what I learn into practice through both team collaborations and self-made projects. My daily tools are Spring Boot, Hibernate (JPA), REST APIs and PostgreSQL, secured with JWT authentication and backed by Redis, WebSockets, Docker and CI/CD pipelines.
 </p>
 
 <p align="justify">
@@ -19,6 +19,8 @@ I care about clean architecture, readable code and production-ready decisions, b
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
 <h3 align="center">Tools</h3>
+
+<div align="left">
 
 <!-- Backend -->
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
@@ -56,13 +58,19 @@ I care about clean architecture, readable code and production-ready decisions, b
 <img src="https://img.shields.io/badge/Agile-0052CC?style=flat&logo=jira&logoColor=white" />
 <img src="https://img.shields.io/badge/Waterfall-5c5c5c?style=flat" />
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
 <h3 align="center">Contact</h3>
+
+<div align="left">
 
 <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-1c1c28?style=flat-square&logo=instagram&logoColor=ff6b9d" /><img src="https://img.shields.io/badge/USERNAME-ff6b9d?style=flat-square" /></a>
 <a href="https://discord.com/users/ID"><img src="https://img.shields.io/badge/DISCORD-1c1c28?style=flat-square&logo=discord&logoColor=a78bfa" /><img src="https://img.shields.io/badge/USERNAME-a78bfa?style=flat-square" /></a>
 <a href="https://pinterest.com/USERNAME"><img src="https://img.shields.io/badge/PINTEREST-1c1c28?style=flat-square&logo=pinterest&logoColor=f43f5e" /><img src="https://img.shields.io/badge/USERNAME-f43f5e?style=flat-square" /></a>
 <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/TELEGRAM-1c1c28?style=flat-square&logo=telegram&logoColor=38bdf8" /><img src="https://img.shields.io/badge/USERNAME-38bdf8?style=flat-square" /></a>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b9d,100:a78bfa&height=70&section=footer" width="100%" />
