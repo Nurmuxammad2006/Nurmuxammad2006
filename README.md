@@ -1,4 +1,7 @@
-<img src="https://github.com/user-attachments/assets/d46948bd-1fd7-415b-b483-e3bdb1c53fc9" width="100%" alt="Itachi Banner" />
+<img src="https://github.com/user-attachments/assets/d46948bd-1fd7-415b-b483-e3bdb1c53fc9"
+     width="100%"
+     height="650px"
+     alt="Itachi Banner" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b9d,100:a78bfa&height=3&section=header" width="100%" />
 
